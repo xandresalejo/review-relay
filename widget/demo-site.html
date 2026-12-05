@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demo website · Review Relay widget</title>
+  <style>
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #faf8f5; color: #222; }
+    .banner { background: #fff4d6; color: #7a5800; font: 13px -apple-system, sans-serif; padding: 8px 16px; text-align: center; }
+    .hero { background: #1f1b18; color: #fff; text-align: center; padding: 48px 16px; }
+    .hero h1 { font-weight: normal; letter-spacing: 2px; margin: 0 0 8px; }
+    section { padding: 32px 16px; }
+  </style>
+</head>
+<body>
+  <div class="banner">Demo page for the CEN 4010 prototype. This is not the real business website.
+    The reviews below are synthetic and come from Review Relay's feed.</div>
+  <div class="hero">
+    <h1>Photo Booth Rentals</h1>
+    <p>Weddings · Quinceañeras · Corporate events · South Florida</p>
+  </div>
+  <section>
+    <!-- This is the whole integration: one div and one script tag. -->
+    <div id="review-relay" data-feed="/feed.json"
+         data-google="https://www.google.com/maps/search/Afters+Photo+Booth"></div>
+    <script src="/widget.js" defer></script>
+  </section>
+</body>
+</html>
