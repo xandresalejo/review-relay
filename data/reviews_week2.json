@@ -1,0 +1,275 @@
+{
+  "note": "Synthetic reviews for testing. Not real customers (NFR-04). Week 2: rv-001 and rv-002 edited, rv-004 deleted, rv-031 new.",
+  "reviews": [
+    {
+      "review_id": "rv-001",
+      "reviewer_name": "Maria G.",
+      "rating": 5,
+      "text": "The photo booth was the hit of our wedding reception! Guests kept coming back all night and the prints came out gorgeous. Update: we just got our album and it is even better than we imagined!",
+      "posted_at": "2026-11-01T11:00:00+00:00",
+      "updated_at": "2026-11-20T15:00:00+00:00",
+      "google_url": "https://example.com/synthetic-google-review/rv-001"
+    },
+    {
+      "review_id": "rv-002",
+      "reviewer_name": "Derek P.",
+      "rating": 4,
+      "text": "Booked Afters for my wife's 40th birthday party and everyone loved the props. Booking took a couple of emails but worth it.",
+      "posted_at": "2026-11-01T12:00:00+00:00",
+      "updated_at": "2026-11-20T16:00:00+00:00",
+      "google_url": "https://example.com/synthetic-google-review/rv-002"
+    },
+    {
+      "review_id": "rv-003",
+      "reviewer_name": "Deals Miami",
+      "rating": 5,
+      "text": "Nice booth but for the cheapest DJ in Miami check out www.djdeals-mia.example and use code PARTY50!",
+      "posted_at": "2026-11-02T13:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-003"
+    },
+    {
+      "review_id": "rv-005",
+      "reviewer_name": "Jason K.",
+      "rating": 4,
+      "text": "Great experience at our company holiday party. The attendant was friendly and kept the line moving.",
+      "posted_at": "2026-11-03T15:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-005"
+    },
+    {
+      "review_id": "rv-006",
+      "reviewer_name": "Gloria S.",
+      "rating": 5,
+      "text": "Amazing booth at our wedding! If anyone wants the photographer we used, call me at 561-555-0142.",
+      "posted_at": "2026-11-03T16:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-006"
+    },
+    {
+      "review_id": "rv-007",
+      "reviewer_name": "Priya S.",
+      "rating": 5,
+      "text": "We had the 360 booth at our sweet 16 and the girls could not get enough of it. Videos were ready right away.",
+      "posted_at": "2026-11-04T17:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-007"
+    },
+    {
+      "review_id": "rv-008",
+      "reviewer_name": "Steven B.",
+      "rating": 2,
+      "text": "The booth arrived late to our wedding and we missed the first hour of the reception photos.",
+      "posted_at": "2026-11-04T18:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-008"
+    },
+    {
+      "review_id": "rv-009",
+      "reviewer_name": "Carlos M.",
+      "rating": 5,
+      "text": "Setup was early and stress-free, which meant one less thing to worry about on our wedding day.",
+      "posted_at": "2026-11-05T10:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-009"
+    },
+    {
+      "review_id": "rv-010",
+      "reviewer_name": "Nicole R.",
+      "rating": 5,
+      "text": "The prints were such high quality. Our guests used them as favors and loved taking them home.",
+      "posted_at": "2026-11-05T11:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-010"
+    },
+    {
+      "review_id": "rv-011",
+      "reviewer_name": "Insta Growth",
+      "rating": 5,
+      "text": "Want more followers for your business? Buy followers cheap, DM me on instagram today.",
+      "posted_at": "2026-11-06T12:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-011"
+    },
+    {
+      "review_id": "rv-012",
+      "reviewer_name": "Tom H.",
+      "rating": 4,
+      "text": "Fun addition to our graduation party. The digital copies made it easy for everyone to share pics.",
+      "posted_at": "2026-11-06T13:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-012"
+    },
+    {
+      "review_id": "rv-013",
+      "reviewer_name": "Lauren B.",
+      "rating": 5,
+      "text": "Afters made our bridal shower so special! The team was so sweet and the backdrop was stunning.",
+      "posted_at": "2026-11-07T14:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-013"
+    },
+    {
+      "review_id": "rv-014",
+      "reviewer_name": "Karen M.",
+      "rating": 1,
+      "text": "The printer broke halfway through our party and nobody could fix it. Very disappointing.",
+      "posted_at": "2026-11-07T15:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-014"
+    },
+    {
+      "review_id": "rv-015",
+      "reviewer_name": "Kevin D.",
+      "rating": 5,
+      "text": "Everyone at our corporate gala was talking about the booth. Professional staff and beautiful photos.",
+      "posted_at": "2026-11-08T16:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-015"
+    },
+    {
+      "review_id": "rv-016",
+      "reviewer_name": "Isabella F.",
+      "rating": 5,
+      "text": "We used Afters for our baby shower and the pictures are so cute. Will be booking again for the first birthday!",
+      "posted_at": "2026-11-08T17:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-016"
+    },
+    {
+      "review_id": "rv-017",
+      "reviewer_name": "Mike L.",
+      "rating": 5,
+      "text": "Loved the props and prints at our birthday party. Email me at mike.l.party@example.com for photos from that night!",
+      "posted_at": "2026-11-09T18:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-017"
+    },
+    {
+      "review_id": "rv-018",
+      "reviewer_name": "Marcus W.",
+      "rating": 5,
+      "text": "Our anniversary party was a blast and the photo booth was the best part. Props were hilarious.",
+      "posted_at": "2026-11-09T10:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-018"
+    },
+    {
+      "review_id": "rv-019",
+      "reviewer_name": "Sofia V.",
+      "rating": 5,
+      "text": "Absolutely loved the booth at our wedding. Our guests are still sending me their photos!",
+      "posted_at": "2026-11-10T11:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-019"
+    },
+    {
+      "review_id": "rv-020",
+      "reviewer_name": "Crypto Kings",
+      "rating": 5,
+      "text": "Earn passive income with bitcoin, click here to learn how: https://get-rich.example",
+      "posted_at": "2026-11-10T12:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-020"
+    },
+    {
+      "review_id": "rv-021",
+      "reviewer_name": "Brian T.",
+      "rating": 4,
+      "text": "Solid service for our office party. Booth looked sleek and the photos printed fast.",
+      "posted_at": "2026-11-11T13:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-021"
+    },
+    {
+      "review_id": "rv-022",
+      "reviewer_name": "Emily C.",
+      "rating": 5,
+      "text": "The attendant was amazing with the kids at my son's birthday party and the prints came out perfect.",
+      "posted_at": "2026-11-11T14:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-022"
+    },
+    {
+      "review_id": "rv-023",
+      "reviewer_name": "Luis P.",
+      "rating": 2,
+      "text": "Photos were fine but the attendant was rude to some of our guests at the birthday party.",
+      "posted_at": "2026-11-12T15:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-023"
+    },
+    {
+      "review_id": "rv-024",
+      "reviewer_name": "Rafael O.",
+      "rating": 5,
+      "text": "Booked for our quince and it exceeded expectations. Guests lined up the whole night.",
+      "posted_at": "2026-11-12T16:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-024"
+    },
+    {
+      "review_id": "rv-025",
+      "reviewer_name": "Hannah J.",
+      "rating": 5,
+      "text": "Such a fun experience at our wedding! The GIFs were everyone's favorite and easy to share.",
+      "posted_at": "2026-11-13T17:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-025"
+    },
+    {
+      "review_id": "rv-026",
+      "reviewer_name": "Tanya R.",
+      "rating": 5,
+      "text": "Great service at our baby shower. My sister wants to book too, her number is (954) 555-0199.",
+      "posted_at": "2026-11-13T18:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-026"
+    },
+    {
+      "review_id": "rv-027",
+      "reviewer_name": "Victor A.",
+      "rating": 5,
+      "text": "Great team, on time, and the photos are memories we will keep forever. Thank you Afters!",
+      "posted_at": "2026-11-14T10:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-027"
+    },
+    {
+      "review_id": "rv-028",
+      "reviewer_name": "Chloe N.",
+      "rating": 4,
+      "text": "The booth was a great touch at our engagement party. Loved the backdrop and the props.",
+      "posted_at": "2026-11-14T11:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-028"
+    },
+    {
+      "review_id": "rv-029",
+      "reviewer_name": "PartyPix Rentals",
+      "rating": 5,
+      "text": "Why pay luxury prices? Book with us instead and get a free gift with every rental at partypix.example.com",
+      "posted_at": "2026-11-15T12:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-029"
+    },
+    {
+      "review_id": "rv-030",
+      "reviewer_name": "Andre E.",
+      "rating": 5,
+      "text": "We had Afters at our company's anniversary celebration and the staff handled a huge crowd perfectly.",
+      "posted_at": "2026-11-15T13:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-030"
+    },
+    {
+      "review_id": "rv-031",
+      "reviewer_name": "Daniela Q.",
+      "rating": 5,
+      "text": "Booked Afters last minute for our holiday party and they made it happen. The prints were a hit!",
+      "posted_at": "2026-11-21T12:00:00+00:00",
+      "updated_at": null,
+      "google_url": "https://example.com/synthetic-google-review/rv-031"
+    }
+  ]
+}
