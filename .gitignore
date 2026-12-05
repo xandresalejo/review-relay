@@ -1,0 +1,18 @@
+# Secrets: never commit (NFR-05)
+.env
+
+# Runtime data created when you run the app
+reviewrelay.db
+*.db
+widget/feed.json
+outbox/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
